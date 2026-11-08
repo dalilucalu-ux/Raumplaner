@@ -1,0 +1,39 @@
+/* Fixed drawing viewport: editor dialogs and feedback never shift the room. */
+html{scrollbar-gutter:stable}
+main{height:calc(100dvh - 88px);min-height:0;overflow:hidden}
+.sidebar{min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+.workspace{min-height:0;overflow:hidden}
+.planner-area{display:flex;flex:1;min-height:0}
+.canvas-wrap{min-height:0;height:100%;contain:layout paint;overflow-anchor:none}
+canvas{user-select:none;-webkit-user-select:none;overscroll-behavior:none}
+.workspace-top{gap:20px;flex-shrink:0}
+.plan-actions{display:flex;gap:8px;align-items:center;flex-shrink:0}
+.plan-actions .button{white-space:nowrap}
+.workspace-bottom{flex-shrink:0}
+.plan-feedback{height:48px;min-height:48px;overflow:auto;padding-top:8px}
+.warnings{padding:0;font-size:11px}
+.warnings:empty{display:none}
+.arrange-status{font-size:10px;color:#7a856c;margin:0 0 4px}
+.arrange-status:empty{display:none}
+.sidebar,.workspace{overflow-anchor:none}
+.panel>h2{font-size:18px}
+.panel>.muted{margin-bottom:20px;font-size:11px;line-height:1.65}
+#opening-form{padding:18px 16px;background:#f3f5ed;border:1px solid #e1e5d8;border-radius:10px}
+#opening-form label{margin-bottom:14px}
+#opening-form .two-col{gap:10px}
+#opening-form label>span{font-size:10px}
+#opening-list{font-size:11px;line-height:1.6;color:#88917c;margin-top:14px}
+#furniture-panel .library{gap:9px}
+.furniture-card{padding:12px 10px}
+.furniture-card strong{margin-top:7px}
+.draw-button{padding:12px;margin-top:12px}
+.object-dialog.inspector{margin:auto;padding:24px;max-width:420px;width:calc(100% - 32px);max-height:85dvh;border:1px solid #dce0d4;border-radius:14px;overflow:auto;overscroll-behavior:contain}
+.object-dialog .section-title{margin-bottom:16px;gap:12px}
+.object-dialog .section-title h2{font-family:Georgia,serif;font-size:25px;font-weight:400;margin:0}
+.object-dialog .icon-button{padding:0 4px}
+.object-dialog label{font-size:12px}
+.object-dialog .action-row{margin-top:16px;padding-top:16px;border-top:1px solid #e1e4d9}
+@media(max-width:1150px){.plan-actions .button{font-size:10px;padding:10px}.workspace-top{gap:12px}.workspace-top h2{font-size:22px}}
+@media(max-width:900px){.workspace-top{flex-wrap:wrap;gap:12px}.plan-actions{width:100%}.plan-actions .button{flex:1}}
+@media(max-width:720px){main{height:auto;min-height:0;overflow:visible}.sidebar{overflow:visible;scrollbar-gutter:auto}.workspace{height:760px;height:88dvh;min-height:600px;max-height:900px}.canvas-wrap{min-height:0}.planner-area{min-height:0}.workspace-bottom{gap:10px}.plan-feedback{height:54px;min-height:54px}.workspace-top{flex-wrap:nowrap}.plan-actions{width:auto}.plan-actions .button{white-space:normal;font-size:10px;padding:9px}.plan-actions #auto-arrange{max-width:150px}.workspace-top h2{font-size:21px}.object-dialog.inspector{padding:22px}}
+@media(max-width:450px){.workspace-top{flex-wrap:wrap}.plan-actions{width:100%}.plan-actions #auto-arrange{max-width:none}}

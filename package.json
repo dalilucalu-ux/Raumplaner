@@ -1,0 +1,12 @@
+{
+  "name": "raumplaner",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs",
+    "build": "esbuild viewer3d.js --bundle --format=iife --target=es2020 --minify --outfile=viewer3d.bundle.js --legal-comments=eof",
+    "test": "node --test app.test.cjs scene3d.test.cjs server.test.cjs"
+  },
+  "dependencies": {"three": "0.180.0"},
+  "devDependencies": {"esbuild": "0.25.11"}
+}
